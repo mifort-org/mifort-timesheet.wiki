@@ -27,5 +27,12 @@ Our application is based on the last NodeJS(5.x) + Express framework. MongoDB is
 The full list of dependencies can be found on [[Backend|Backend]] and [[Frontend|Frontend]] overview wiki pages.
 
 ## External services dependencies
+#### Mailgun
+Timesheet application uses Mailgun e-mail service to send user notifications and invitations to use Mifort time-tracking system.
 
+#### Google 
+Google authentication is used to Sign In.
+Timesheet requests the follow Googlу scopes:
+- `https://www.googleapis.com/auth/userinfo.email` - View your email address
+- `https://www.googleapis.com/auth/userinfo.profile` - View your basic profile info
  
