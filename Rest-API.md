@@ -1,4 +1,4 @@
-## Timesheet(Timelog) API
+## Timesheet API
 ***
 
 ## Project API
