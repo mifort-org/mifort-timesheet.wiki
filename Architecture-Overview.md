@@ -32,7 +32,7 @@ Timesheet application uses Mailgun e-mail service to send user notifications and
 
 #### Google 
 Google authentication is used to Sign In.
-Timesheet requests the follow Googlу scopes:
+Timesheet requests the following Google scopes:
 - `https://www.googleapis.com/auth/userinfo.email` - View your email address
 - `https://www.googleapis.com/auth/userinfo.profile` - View your basic profile info
  
