@@ -1,0 +1,31 @@
+Timesheet is the first independent web application from Mifort business automation suite. The application can be integrated in Mifort business automation block of applications. It will be usefull for companies, which want to have easy way to control time of employees/managers/freelancers. 
+
+## Common applications integration schema
+Integration is based on a message bus.
+[Picture 1]
+
+##### Advantages of this approach:
+- easy and flexible scalability
+- simple update and adding of a new version of each subsystem
+- application independence
+- free deployment strategy
+- common message structure
+
+##### Disadvanteges:
+- asynchronous update
+- common message bus is a bottleneck of integration
+- difficult to change a common message format
+
+## Timesheet high-level architecture
+Timesheet application has a really simple structure.
+[Picture 2]
+
+Each part of application can be deployed separatly. Backend part is a bunch of well-designed JSON Rest APIs, which can be used by any clients. Description of Rest API can be found [[here|Rest API]]. Frontend is a web-client for Rest API with intuitive design and modern technologies. To start using web application click [here](https://timesheet.mifort.org/).
+
+## Frameworks and deployment artifacts
+Our application is based on the last NodeJS(5.x) + Express framework. MongoDB is used as DB storage. MongoDB is one of the most popular/stable/supportable NoSQL DB. Frontend is based on AngularJS and Bootstrap.
+The full list of dependencies can be found on [[Backend|Backend]] and [[Frontend|Frontend]] overview wiki pages.
+
+## External services dependencies
+
+ 
