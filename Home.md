@@ -1,4 +1,4 @@
-<div style="text-align:center">Welcome to the Mifort Timesheet wiki!</div>
+Welcome to the Mifort Timesheet wiki!
 
 ### Table of Contents
 * [[Introduction|Introduction]]
