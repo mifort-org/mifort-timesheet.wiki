@@ -1,3 +1,5 @@
+[[images/logo.png]]
+
 Welcome to the Mifort Timesheet wiki!
 
 ### Table of Contents
