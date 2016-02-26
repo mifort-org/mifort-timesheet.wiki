@@ -1,7 +1,10 @@
 Welcome to the Mifort Timesheet wiki!
 
 ### Table of Contents
-* [[Introduction|Introduction]]
-* [[Architecture Overview|Architecture Overview]]
-* [[Rest API|Rest API]]
-* [[Frontend|Frontend]]
+  * **[[Home]]**
+  * **[[Introduction]]**
+  * **[[Architecture|Architecture Overview]]**
+      * [[Overview|Architecture Overview]]
+      * [[Frontend]]
+      * [[Backend]]
+  * **[[Rest API]]**
