@@ -20,7 +20,7 @@ Timesheet application is based on the following technologies:
 * AngularJS
 * Twitter Bootstrap
 
-It means that Mifort Timesheet is a full-stack JavaScript application with NoSQL datastorage. 
+It means that Mifort Timesheet is a full-stack JavaScript application with NoSQL datastorage. Such stack of technologies allows us to be flexible and fast add new features and integration points.
   
 ### More info
 You can find more information on our [site]().
