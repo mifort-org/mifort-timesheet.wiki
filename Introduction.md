@@ -13,6 +13,14 @@ Mifort timesheet - the full independent web application, which automate a time t
 [[images/report.png]]
 
 ### Technologies & Frameworks
+Timesheet application is based on the following technologies:
+* NodeJS
+* Express
+* MongoDB
+* AngularJS
+* Twitter Bootstrap
 
+It means that Mifort Timesheet is a full-stack JavaScript application with NoSQL datastorage. 
+  
 ### More info
 You can find more information on our [site]().
