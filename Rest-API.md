@@ -9,3 +9,6 @@
 
 ## Report API
 ***
+
+## Errors 
+***
