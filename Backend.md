@@ -16,4 +16,4 @@ First of all backend is a banch of [[Rest|Rest API]] services. Rest API allows t
 Each domain entity has full set of needed and customizable Rest services. 
 
 #### Techologies
-Backend is based on Express and NodeJS. We support the last stable versions of these frameworks. By default application has JSON limitation of 1mb.
+Backend is based on Express and NodeJS. We support the last stable versions of these frameworks. By default application has JSON size limitation of 1mb.
