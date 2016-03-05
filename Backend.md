@@ -17,3 +17,21 @@ Each domain entity has full set of needed and customizable Rest services.
 
 #### Techologies
 Backend is based on Express and NodeJS. We support the last stable versions of these frameworks. By default application has JSON size limitation of 1mb.
+
+**Dependencies**
+* express
+* body-parser
+* connect-mongo
+* cookie-parser
+* csv-stringify
+* ejs
+* express-session
+* express-validator
+* moment
+* mongodb
+* passport
+* passport-google-oauth
+* request
+* shortid
+* validator
+* winston
