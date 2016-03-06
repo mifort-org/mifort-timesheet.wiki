@@ -4,13 +4,23 @@
 ...
 [Picture 1]
 
-**Timesheet**. Timesheet entry is 1 row in Timesheet table. It's a main domain entity because It contains time and comment fields for each day for each employee. Timesheet entry contains time field (numeric field: float and integer), comment, role, date, id, userId. We use schema less solutions and it allows us to add any additional field without any difficultes. If user has several timesheet entries for ine date, application will store it in separate entities with the same date field.
+**Timesheet**. sd
 
+#### Browsers support
+Edge
+Internet Explorer 9+
+Chrome
+Firefox
+Safari
+Opera
+
+#### Devices
 
 #### Techologies
-Backend is based on Express and NodeJS. We support the last stable versions of these frameworks. By default application has JSON size limitation of 1mb.
+Frontend is based on Angular and angular-based libraries. We support the last stable versions of these libraries. Bower
+used as package manager for them and Grunt as task runner. SCSS used as CSS preprocessor.
 
-**Libraries(Bower components)**
+**Frontend Libraries(Bower components)**
 * jquery.js
 * angular.js
 * angular-route.js
@@ -31,7 +41,7 @@ Backend is based on Express and NodeJS. We support the last stable versions of t
 
 
 #### Grunt 
-Grunt used for minification, concatenation and versification of front-end resources.
+Grunt used for minification, concatenation and versification of frontend resources.
 
 **Grunt plugins**
 * grunt-contrib-watch
