@@ -1,1 +1,49 @@
-Frontend
+### Overview
+
+#### Domain model
+...
+[Picture 1]
+
+**Timesheet**. Timesheet entry is 1 row in Timesheet table. It's a main domain entity because It contains time and comment fields for each day for each employee. Timesheet entry contains time field (numeric field: float and integer), comment, role, date, id, userId. We use schema less solutions and it allows us to add any additional field without any difficultes. If user has several timesheet entries for ine date, application will store it in separate entities with the same date field.
+
+#### Rest services architecture
+First of all backend is a banch of [[Rest|Rest API]] services. Rest API allows to implement as many clients as developers wish. They can be Web client, mobile applications, command line tools, messagers(Skype, Slack, etc.).
+Each domain entity has full set of needed and customizable Rest services. 
+
+#### Techologies
+Backend is based on Express and NodeJS. We support the last stable versions of these frameworks. By default application has JSON size limitation of 1mb.
+
+Bower
+
+**Grunt plugins**
+*grunt-contrib-watch
+*grunt-contrib-clean
+*grunt-contrib-copy
+*grunt-contrib-concat
+*grunt-mkdir
+*grunt-remove
+*grunt-usemin
+*grunt-ng-annotate
+*grunt-contrib-uglify
+*grunt-contrib-cssmin
+*grunt-notify
+*grunt-cache-breaker
+*grunt-angular-templates
+
+**Dependencies**
+* express
+* body-parser
+* connect-mongo
+* cookie-parser
+* csv-stringify
+* ejs
+* express-session
+* express-validator
+* moment
+* mongodb
+* passport
+* passport-google-oauth
+* request
+* shortid
+* validator
+* winston
