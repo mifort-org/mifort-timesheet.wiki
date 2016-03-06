@@ -14,7 +14,9 @@
 * Safari
 * Opera
 
-#### Devices
+#### Devices support
+* Desktop
+* Tablet
 
 #### Techologies
 Frontend is based on Angular and angular-based libraries. We support the last stable versions of these libraries. Bower
