@@ -30,6 +30,8 @@ Backend is based on Express and NodeJS. We support the last stable versions of t
 * angular-intro.js
 
 
+**Grunt**
+Grunt used for minification, concatenation and versification of front-end resources.
 **Grunt plugins**
 * grunt-contrib-watch
 * grunt-contrib-clean
