@@ -6,14 +6,29 @@
 
 **Timesheet**. Timesheet entry is 1 row in Timesheet table. It's a main domain entity because It contains time and comment fields for each day for each employee. Timesheet entry contains time field (numeric field: float and integer), comment, role, date, id, userId. We use schema less solutions and it allows us to add any additional field without any difficultes. If user has several timesheet entries for ine date, application will store it in separate entities with the same date field.
 
-#### Rest services architecture
-First of all backend is a banch of [[Rest|Rest API]] services. Rest API allows to implement as many clients as developers wish. They can be Web client, mobile applications, command line tools, messagers(Skype, Slack, etc.).
-Each domain entity has full set of needed and customizable Rest services. 
 
 #### Techologies
 Backend is based on Express and NodeJS. We support the last stable versions of these frameworks. By default application has JSON size limitation of 1mb.
 
-Bower
+**Libraries(Bower components)**
+*jquery/dist/jquery.min.js
+*angular/angular.min.js
+*angular-route/angular-route.min.js
+*angular-bootstrap/ui-bootstrap-tpls.min.js
+*underscore/underscore-min.js
+*moment/min/moment.min.js
+*angular-moment/angular-moment.min.js
+*angular-cookies/angular-cookies.min.js
+*angular-ui-grid/ui-grid.min.js
+*angular-click-outside/clickoutside.directive.js
+*bootstrap-daterangepicker/daterangepicker.js
+*ng-bs-daterangepicker/dist/ng-bs-daterangepicker.min.js
+*angular-ui-notification/dist/angular-ui-notification.min.js
+*ui-select/dist/select.js
+*angular-sanitize/angular-sanitize.js
+*intro.js/minified/intro.min.js
+*angular-intro.js/build/angular-intro.min.js
+
 
 **Grunt plugins**
 *grunt-contrib-watch
@@ -29,21 +44,3 @@ Bower
 *grunt-notify
 *grunt-cache-breaker
 *grunt-angular-templates
-
-**Dependencies**
-* express
-* body-parser
-* connect-mongo
-* cookie-parser
-* csv-stringify
-* ejs
-* express-session
-* express-validator
-* moment
-* mongodb
-* passport
-* passport-google-oauth
-* request
-* shortid
-* validator
-* winston
