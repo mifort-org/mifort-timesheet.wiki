@@ -7,12 +7,12 @@
 **Timesheet**. sd
 
 #### Browsers support
-Edge
-Internet Explorer 9+
-Chrome
-Firefox
-Safari
-Opera
+* Edge
+* Internet Explorer 9+
+* Chrome
+* Firefox
+* Safari
+* Opera
 
 #### Devices
 
