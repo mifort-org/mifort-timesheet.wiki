@@ -31,16 +31,16 @@ Backend is based on Express and NodeJS. We support the last stable versions of t
 
 
 **Grunt plugins**
-*grunt-contrib-watch
-*grunt-contrib-clean
-*grunt-contrib-copy
-*grunt-contrib-concat
-*grunt-mkdir
-*grunt-remove
-*grunt-usemin
-*grunt-ng-annotate
-*grunt-contrib-uglify
-*grunt-contrib-cssmin
-*grunt-notify
-*grunt-cache-breaker
-*grunt-angular-templates
+* grunt-contrib-watch
+* grunt-contrib-clean
+* grunt-contrib-copy
+* grunt-contrib-concat
+* grunt-mkdir
+* grunt-remove
+* grunt-usemin
+* grunt-ng-annotate
+* grunt-contrib-uglify
+* grunt-contrib-cssmin
+* grunt-notify
+* grunt-cache-breaker
+* grunt-angular-templates
