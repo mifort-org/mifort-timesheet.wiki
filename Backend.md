@@ -48,3 +48,5 @@ We use MailGun as external service to send notifications. We don't use MailGun n
 Mifort Timesheet supports only Google authentication now. Application needs only base Google info (see above in Domain section). 
 
 Full dependencies list with versions can be founded [here](https://david-dm.org/mifort-org/mifort-timesheet/)
+
+#### Customizability 
