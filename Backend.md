@@ -15,6 +15,8 @@ Timesheet application need the following Google account data:
 
 **Project**. Each company can have 1 and more projects. Project has the same fields as a company + companyId, Project has the same field to give possibility to have separate configuration for each project.
 
+**Assignment**. It's an embeedded entity for User. Theese object representes connection between User and project. Each user can be assigned to any count of project. Assingment fields: projectId, projectName, userId, workload.
+
 #### Rest services architecture
 First of all backend is a banch of [[Rest|Rest API]] services. Rest API allows to implement as many clients as developers wish. They can be Web client, mobile applications, command line tools, messagers(Skype, Slack, etc.).
 Each domain entity has full set of needed and customizable Rest services. 
