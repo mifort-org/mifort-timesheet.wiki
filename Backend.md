@@ -37,3 +37,5 @@ Backend is based on Express and NodeJS. We support the last stable versions of t
 * _shortid_ - used to generate unique strings (unique request file names)
 * _validator_ - validate any string values (used to implement custom validators)
 * _winston_ - all log functionality
+
+Full dependencies list with versions can be founded [here](https://david-dm.org/mifort-org/mifort-timesheet/)
