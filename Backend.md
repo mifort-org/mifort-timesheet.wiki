@@ -62,3 +62,16 @@ Timesheet application has a set of configuration variables.
 
 **Packages**
 All backend functionality is placed on 'backend' folder. Rest and public API for each Domain object are in separate files (company.js, project.js, user.js, timelog.js). There are also separate files for each big functionality part(report.js, admin.js, router.js). Rest API functions have prefix _'rest'_. _'lib'_ folder contains common parts which are used for configuration, e-mail integration, db access.
+
+**How to add Rest service to any entities?**
+You can just add needed JavaScript function to any file. We recomend to use _'rest'_ prefix fo Rest API. After implementation of JS function just add function to suitable router from router.js. You can also implement your own router and add it to main 'versionRouter' object.
+
+**How to change e-mail notification implementation?**
+If you want to change e-mail template, you can just change ejs template from [backend/libs/mail-templates](https://github.com/mifort-org/mifort-timesheet/blob/master/backend/libs/mail-templates/invite.ejs)
+If you want to change implementation of e-mail notification, you should change sendInvite(to, companyName) function from [mail.js](https://github.com/mifort-org/mifort-timesheet/blob/master/backend/libs/mail.js)
+```javascript
+exports.sendInvite = function(to, companyName) {
+    console.log("Doing something");
+}
+```
+The similar approach can be used for any part of application. Just change it, comment it, create issues. This is Open Source!
