@@ -43,4 +43,8 @@ Backend is based on Express and NodeJS. We support the last stable versions of t
 * _validator_ - validate any string values (used to implement custom validators)
 * _winston_ - all log functionality
 
+**External dependencies**
+We use MailGun as external service to send notifications. We don't use MailGun npm package. We use MailGun Rest API because it allows to change e-mail service more easy.
+Mifort Timesheet supports only Google authentication now. Application needs only base Google info (see above in Domain section). 
+
 Full dependencies list with versions can be founded [here](https://david-dm.org/mifort-org/mifort-timesheet/)
