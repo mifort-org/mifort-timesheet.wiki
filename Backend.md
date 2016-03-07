@@ -1,4 +1,5 @@
 ### Overview
+Mifort Timesheet backend is based on NodeJS + Express + MongoDB. 
 
 #### Domain model
 Timesheet application has an easy domain model. There are several basic domain objects: User, Company, Project, Assignment and Timesheet entry.
