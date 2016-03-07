@@ -59,3 +59,6 @@ Timesheet application has a set of configuration variables.
 * _GOOGLE_CLIENT_ID_ - Google web application client id (needed for google oauth and to setup requested application rights)
 * _GOOGLE_CLIENT_SECRET_ - Google web application secret (needed for google authentication)
 * _GOOGLE_CALLBACK_ - callback URI after Google authentication
+
+**Packages**
+All backend functionality is placed on 'backend' folder. Rest and public API for each Domain object are in separate files (company.js, project.js, user.js, timelog.js). There are also separate files for each big functionality part(report.js, admin.js, router.js). Rest API functions have prefix _'rest'_. _'lib'_ folder contains common parts which are used for configuration, e-mail integration, db access.
