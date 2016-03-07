@@ -21,19 +21,19 @@ Each domain entity has full set of needed and customizable Rest services.
 Backend is based on Express and NodeJS. We support the last stable versions of these frameworks. By default application has JSON size limitation of 1mb.
 
 **Dependencies**
-* express
-* body-parser
-* connect-mongo
-* cookie-parser
-* csv-stringify
-* ejs
-* express-session
-* express-validator
-* moment
-* mongodb
-* passport
-* passport-google-oauth
-* request
-* shortid
-* validator
-* winston
+* _express_ - web framework for NodeJS
+* _body-parser_ - middleware to parse HTTP body to JSON
+* _connect-mongo_ - used to store sessions in Mongo
+* _cookie-parser_ - cookie support
+* _csv-stringify_ - used to export reports to CSV file
+* _ejs_ - JS template engine (used to render e-mail template)
+* _express-session_ - support sessions by cookie
+* _express-validator_ - validate request paramets/bodu
+* _moment_ - use for Date parse/management
+* _mongodb_ - MongoDB driver
+* _passport_ - common part of authentication
+* _passport-google-oauth_ - Google authentication support
+* _request_ - used to call external Rest API (for example MailGun integration)
+* _shortid_ - used to generate unique strings (unique request file names)
+* _validator_ - validate any string values (used to implement custom validators)
+* _winston_ - all log functionality
