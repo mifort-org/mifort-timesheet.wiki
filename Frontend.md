@@ -42,7 +42,7 @@ used as package manager for them and Grunt as task runner. SCSS used as CSS prep
 * angular-intro.js
 
 
-#### Grunt used for minification, concatenation and versification of frontend resources.
+**Grunt** used for minification, concatenation and versification of frontend resources.
 
 **Grunt plugins**
 * grunt-contrib-watch
