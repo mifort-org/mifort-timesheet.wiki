@@ -11,6 +11,8 @@ Timesheet application need the following Google account data:
 * https://www.googleapis.com/auth/userinfo.email - View your email address
 * https://www.googleapis.com/auth/userinfo.profile - View your basic profile info
 
+**Company**. This entity represent company which uses Mifort Timesheet as a timetracking system. Company fields: id, name, emails (array of emails where system will send invitation), template (the object contains a set of default fields for timesheet. Template is used to build timesheet fields/columns. Template is also used to fill default value for timesheet for whole company), periods (nested array of periods. Period is just 2 dates: start and end date. Period used to specify periods how employees will fill their timesheets), availablePositions (array of positions of company. Default values: CEO, CTO, Designer, Developer, Junior Developer, Junior QA, Manager, QA, Senior Developer, Senior QA, Teamlead, UX), dayTypes (nested array of day types which is used to define weekends, holidays, etc. Default day types: Weekend, Corporate, Holiday), defaultValues (nested array of documents to store day types).
+
 #### Rest services architecture
 First of all backend is a banch of [[Rest|Rest API]] services. Rest API allows to implement as many clients as developers wish. They can be Web client, mobile applications, command line tools, messagers(Skype, Slack, etc.).
 Each domain entity has full set of needed and customizable Rest services. 
