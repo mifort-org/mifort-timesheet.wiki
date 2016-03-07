@@ -1,5 +1,5 @@
 ### Overview
-Mifort Timesheet backend is based on NodeJS + Express + MongoDB. 
+Mifort Timesheet backend is based on NodeJS + Express + MongoDB. Backend gives Rest API for CRUD operations, report generation, field configuration, email notification. 
 
 #### Domain model
 Timesheet application has an easy domain model. There are several basic domain objects: User, Company, Project, Assignment and Timesheet entry.
@@ -51,3 +51,11 @@ Mifort Timesheet supports only Google authentication now. Application needs only
 Full dependencies list with versions can be founded [here](https://david-dm.org/mifort-org/mifort-timesheet/)
 
 #### Customizability 
+**Configuration** 
+Timesheet application has a set of configuration variables.
+* _NODE_ENV_ - application mode (production, development)
+* _MONGOLAB_URI_ - MongoDB URI for application
+* _MAIL_API_KEY_ - secret key for external MailGun Sevice
+* _GOOGLE_CLIENT_ID_ - Google web application client id (needed for google oauth and to setup requested application rights)
+* _GOOGLE_CLIENT_SECRET_ - Google web application secret (needed for google authentication)
+* _GOOGLE_CALLBACK_ - callback URI after Google authentication
