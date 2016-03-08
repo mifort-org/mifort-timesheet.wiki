@@ -15,7 +15,7 @@ Timesheet application need the following Google account data:
 
 **Company**. This entity represent company which uses Mifort Timesheet as a timetracking system. Company fields: id, name, emails (array of emails where system will send invitation), template (the object contains a set of default fields for timesheet. Template is used to build timesheet fields/columns. Template is also used to fill default value for timesheet for whole company), periods (nested array of periods. Period is just 2 dates: start and end date. Period used to specify periods how employees will fill their timesheets), availablePositions (array of positions of company. Default values: CEO, CTO, Designer, Developer, Junior Developer, Junior QA, Manager, QA, Senior Developer, Senior QA, Teamlead, UX), dayTypes (nested array of day types which is used to define weekends, holidays, etc. Default day types: Weekend, Corporate, Holiday), defaultValues (nested array of documents to store day types).
 
-**Project**. Each company can have 1 and more projects. Project has the same fields as a company + companyId, Project has the same field to give possibility to have separate configuration for each project.
+**Project**. Each company can have 1 or more projects. Project has the same fields as a company + companyId, Project has the same field to give possibility to have separate configuration for each project.
 
 **Assignment**. It's an embeedded entity for User. Theese object representes connection between User and project. Each user can be assigned to any count of project. Assingment fields: projectId, projectName, userId, workload.
 
