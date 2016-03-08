@@ -68,7 +68,7 @@ You can just add needed JavaScript function to any file. We recomend to use _'re
 
 **How to change e-mail notification implementation?**
 If you want to change e-mail template, you can just change ejs template from [backend/libs/mail-templates](https://github.com/mifort-org/mifort-timesheet/blob/master/backend/libs/mail-templates/invite.ejs)
-If you want to change implementation of e-mail notification, you should change sendInvite(to, companyName) function from [mail.js](https://github.com/mifort-org/mifort-timesheet/blob/master/backend/libs/mail.js)
+If you want to change implementation of e-mail notification, you should change sendInvite(to, companyName) function from [mail.js](https://github.com/mifort-org/mifort-timesheet/blob/master/backend/libs/mail.js).
 ```javascript
 exports.sendInvite = function(to, companyName) {
     console.log("Doing something");
