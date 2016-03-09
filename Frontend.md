@@ -1,8 +1,19 @@
 ### Overview
 
-#### Domain model
-...
-[Picture 1]
+Mifort Timesheet frontend is based on HTML5/CSS3(SASS)/Angular.
+
+#### Custom Directives
+
+* bootstrapTabs - for left-side vertical tabs
+* tableCell - for Calendar page month day cell
+* projectRow - for each project on Projects page
+* preferences - to with data in Localstorage
+* customDay - for each Custom day hexagon on Calendar page
+* propsFilter - angular filter for ng-repeat to filter values in Array 
+* dropdownFilter - for filter popup on Reports page
+* reportDatePicker - for filter by dates on Reports page
+* timesheetIntro - for Intro Wizard on each page
+* cuttedComment - for shortening the long comments on Reports page
 
 **Timesheet**. sd
 
