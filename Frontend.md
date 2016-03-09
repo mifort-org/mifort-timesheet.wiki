@@ -55,18 +55,16 @@ used as package manager for them and Grunt as task runner. SCSS used as CSS prep
 **Grunt** used for minification, concatenation and versification of frontend resources.
 
 **Grunt plugins**
-* _grunt-contrib-watch_ - Run predefined tasks whenever watched file patterns are added, changed or deleted
-* _grunt-contrib-clean_ - Clean files and folders
-* _grunt-contrib-copy_ - Copy files and folders
-* _grunt-contrib-concat_ - Concatenate files
-* _grunt-mkdir_ - Create directories with Grunt
-* _grunt-remove_ - Remove directory and files
-
-* _grunt-usemin_ - Replaces references to non-optimized scripts or stylesheets into a set of HTML
-* _grunt-ng-annotate_ - AngularJS dependency injection annotations
-* _grunt-contrib-uglify_ - Minify files with UglifyJS
+* _grunt-contrib-watch_ - run predefined tasks whenever watched file patterns are added, changed or deleted
+* _grunt-contrib-clean_ - clean files and folders
+* _grunt-contrib-copy_ - copy files and folders
+* _grunt-contrib-concat_ - concatenate files
+* _grunt-mkdir_ - create directories with Grunt
+* _grunt-remove_ - remove directory and files
+* _grunt-usemin_ - replaces references to non-optimized scripts or stylesheets into a set of HTML
+* _grunt-ng-annotate_ - angular dependency injection annotations
+* _grunt-contrib-uglify_ - minify files with UglifyJS
 * _grunt-contrib-cssmin_ - Minify CSS
-
-* _grunt-notify_ - Automatic desktop notifications for Grunt errors and warnings
-* _grunt-cache-breaker_ - Cache-breaker, appends a timestamp or md5 hash to any urls
-* _grunt-angular-templates_ - Concatenate & register your AngularJS templates in the $templateCache
+* _grunt-notify_ - automatic desktop notifications for Grunt errors and warnings
+* _grunt-cache-breaker_ - cache-breaker, appends a timestamp or md5 hash to any urls
+* _grunt-angular-templates_ - concatenate & register your AngularJS templates in the $templateCache
