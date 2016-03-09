@@ -17,10 +17,10 @@ Mifort Timesheet frontend is based on HTML5/CSS3(SASS)/Angular.
 **Timesheet**. sd
 
 #### Browsers support
-* _Edge_
 * _Internet Explorer 9+_
+* _Edge_
 * _Chrome_
-* _Firefox-
+* _Firefox_
 * _Safari_
 * _Opera_
 
