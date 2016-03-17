@@ -39,6 +39,13 @@ Content-Type | application/json
 }
 ```
 
+#### Get users by projectId
+Property | Value
+--- | ---
+Method | GET
+URL | /api/v1/user/project/_`<projectId>`_
+Parameters | _projectId_ - unique project Id
+Content-Type | application/json
 ***
 
 ## Errors 
