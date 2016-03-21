@@ -15,7 +15,7 @@ Mifort Timesheet frontend is based on HTML5/CSS3(SASS)/Angular. It has five basi
 * _Tablet_
 
 #### Techologies
-Frontend is based on Angular and angular-based libraries. We support the last stable versions of these libraries. Bower
+Frontend is based on Angular and Angular-based libraries. We support the last stable versions of these libraries. Bower
 used as package manager for them and Grunt as task runner. SCSS used as CSS preprocessor.
 
 **Frontend Libraries(Bower components)**
