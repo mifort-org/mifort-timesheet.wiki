@@ -1,20 +1,6 @@
 ### Overview
 
-Mifort Timesheet frontend is based on HTML5/CSS3(SASS)/Angular.
-
-#### Custom Directives
-* _bootstrapTabs_ - for left-side vertical tabs
-* _tableCell_ - for Calendar page month day cell
-* _projectRow_ - for each project on Projects page
-* _preferences_ - to with data in Localstorage
-* _customDay_ - for each Custom day hexagon on Calendar page
-* _propsFilter_ - angular filter for ng-repeat to filter values in Array
-* _dropdownFilter_ - for filter popup on Reports page
-* _reportDatePicker_ - for filter by dates on Reports page
-* _timesheetIntro_ - for Intro Wizard on each page
-* _cuttedComment_ - for shortening the long comments on Reports page
-
-**Mifort Timesheet** has five basic modules with business logic: Calendar, Employees, Projects, Report and Timesheet. Each of the modules has no decencies on others.
+Mifort Timesheet frontend is based on HTML5/CSS3(SASS)/Angular. It has five basic modules with business logic: Calendar, Employees, Projects, Report and Timesheet. Each of the modules has no decencies on others.
 
 #### Browsers support
 * _Internet Explorer 9+_
@@ -51,6 +37,17 @@ used as package manager for them and Grunt as task runner. SCSS used as CSS prep
 * _intro.js_
 * _angular-intro.js_
 
+#### Custom Directives
+* _bootstrapTabs_ - for left-side vertical tabs
+* _tableCell_ - for Calendar page month day cell
+* _projectRow_ - for each project on Projects page
+* _preferences_ - to with data in Localstorage
+* _customDay_ - for each Custom day hexagon on Calendar page
+* _propsFilter_ - angular filter for ng-repeat to filter values in Array
+* _dropdownFilter_ - for filter popup on Reports page
+* _reportDatePicker_ - for filter by dates on Reports page
+* _timesheetIntro_ - for Intro Wizard on each page
+* _cuttedComment_ - for shortening the long comments on Reports page
 
 **Grunt** used for minification, concatenation and versification of frontend resources.
 
