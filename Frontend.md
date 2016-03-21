@@ -14,7 +14,7 @@ Mifort Timesheet frontend is based on HTML5/CSS3(SASS)/Angular.
 * _timesheetIntro_ - for Intro Wizard on each page
 * _cuttedComment_ - for shortening the long comments on Reports page
 
-**Timesheet**. sd
+**Mifort Timesheet** has five basic modules with business logic: Calendar, Employees, Projects, Report and Timesheet. Each of the modules has no decencies on others.
 
 #### Browsers support
 * _Internet Explorer 9+_
