@@ -19,23 +19,23 @@ Frontend is based on Angular and Angular-based libraries. We support the last st
 used as package manager for them and Grunt as task runner. SCSS used as CSS preprocessor.
 
 **Frontend Libraries(Bower components)**
-* _jquery.js_
-* _angular.js_
-* _angular-route.js_
-* _ui-bootstrap-tpls.js_
-* _underscore.js_
-* _moment.js_
-* _angular-moment.js_
-* _angular-cookies.js_
-* _ui-grid.min.js_
-* _clickoutside.directive.js_
-* _daterangepicker.js_
-* _ng-bs-daterangepicker.js_
-* _angular-ui-notification.js_
+* _jquery.js_ - JavaScript library to work with HTML document traversal and manipulation, event handling, animation, and Ajax
+* _angular.js_ - JavaScript MVW Framework
+* _angular-route.js_ - provides routing and deeplinking services and directives for angular apps
+* _ui-bootstrap-tpls.js_ - ui-bootstrap.min.js + html templates
+* _underscore.js_ - provides a whole mess of useful functional programming helpers without extending any built-in objects
+* _moment.js_ - full featured date library for parsing, validating, manipulating, and formatting dates
+* _angular-moment.js_ - AngularJS directive and filters for moment.js
+* _angular-cookies.js_ - provides a convenient wrapper for reading and writing browser cookies
+* _ui-grid.min.js_ - Angular grid
+* _clickoutside.directive.js_ - Angular directive to detect a click outside of an elements scope
+* _daterangepicker.js_ - date range picker component for Bootstrap
+* _ng-bs-daterangepicker.js_ - Angular directive for bootstrap-daterangepicker
+* _angular-ui-notification.js_ - service providing simple notifications using Bootstrap 3 styles with css transitions for animating
 * _select.js_
-* _angular-sanitize.js_
-* _intro.js_
-* _angular-intro.js_
+* _angular-sanitize.js_ - provides functionality to render HTML
+* _intro.js_ - step-by-step guide and feature introduction
+* _angular-intro.js_ - an angularjs directive that wraps intro.js functionality
 
 **Custom Directives**
 * _bootstrapTabs_ - for left-side vertical tabs
