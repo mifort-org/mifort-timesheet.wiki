@@ -37,7 +37,7 @@ used as package manager for them and Grunt as task runner. SCSS used as CSS prep
 * _intro.js_
 * _angular-intro.js_
 
-#### Custom Directives
+**Custom Directives**
 * _bootstrapTabs_ - for left-side vertical tabs
 * _tableCell_ - for Calendar page month day cell
 * _projectRow_ - for each project on Projects page
