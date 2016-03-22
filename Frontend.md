@@ -3,9 +3,7 @@
 Mifort Timesheet frontend is based on HTML5/CSS3(SASS)/Angular. It has five basic modules with business logic: Calendar, Employees, Projects, Report and Timesheet. Each of the modules has no dependencies on other.
 
 #### Browsers support
-We support only the latest versions of major Browsers and IE10+.
- 
-Thank you for using the latest versions!
+We support only the latest versions of major Browsers and IE10+. Thank you for using the latest versions!
 * _Internet Explorer 10+_
 * _Edge_
 * _Chrome_
