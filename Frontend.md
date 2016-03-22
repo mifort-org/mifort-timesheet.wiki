@@ -61,7 +61,7 @@ used as package manager for them and [Grunt](https://github.com/mifort-org/mifor
 * _grunt-usemin_ - replaces references to non-optimized scripts or stylesheets into a set of HTML
 * _grunt-ng-annotate_ - angular dependency injection annotations
 * _grunt-contrib-uglify_ - minify files with UglifyJS
-* _grunt-contrib-cssmin_ - Minify CSS
+* _grunt-contrib-cssmin_ - minify CSS
 * _grunt-notify_ - automatic desktop notifications for Grunt errors and warnings
 * _grunt-cache-breaker_ - cache-breaker, appends a timestamp or md5 hash to any urls
 * _grunt-angular-templates_ - concatenate & register your AngularJS templates in the $templateCache
