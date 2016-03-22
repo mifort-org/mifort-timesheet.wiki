@@ -72,11 +72,13 @@ used as package manager for them and Grunt as task runner. SCSS used as CSS prep
 
 1. Create folder and add Controller, Service and Template into it if needed under the frontend directory
 2. Create angular.module in your javascript file for new module, define template and routing settings for it
-3. Insert your module as an dependency into app.js
-4. Add new tab for your module to scope.tabs array in bootstrapTabs.js directive
+3. Insert your module as an dependency into [app.js](https://github.com/mifort-org/mifort-timesheet/blob/master/frontend/app.js)
+4. Add new tab for your module to scope.tabs array in [bootstrapTabs.js](https://github.com/mifort-org/mifort-timesheet/blob/master/frontend/components/tabs/bootstrapTabs.js) directive
+
+
 
 If you want to change e-mail template, you can just change ejs template from [backend/libs/mail-templates](https://github.com/mifort-org/mifort-timesheet/blob/master/backend/libs/mail-templates/invite.ejs)
-If you want to change implementation of e-mail notification, you should change sendInvite(to, companyName) function from [mail.js](https://github.com/mifort-org/mifort-timesheet/blob/master/backend/libs/mail.js).
+If you want to change implementation of e-mail notification, you should change sendInvite(to, companyName) function from [app.js](https://github.com/mifort-org/mifort-timesheet/blob/master/frontend/app.js).
 
 ```javascript
 exports.sendInvite = function(to, companyName) {
