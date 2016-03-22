@@ -77,19 +77,7 @@ used as package manager for them and Grunt as task runner. SCSS used as CSS prep
 angular.module('mifortTimesheet', [
     'ngRoute',
     'ngCookies',
-    'ui.bootstrap',
-    'preferences',
-    'angularMoment',
-    'angular-click-outside',
-    'ui.grid',
-    'ui.grid.resizeColumns',
-    'ui.grid.autoResize',
-    'ui.select',
-    'ngSanitize',
-    'ngBootstrap',
-    'ui-notification',
-    'angular-intro',
-    'angular.filter',
+    ...
 
     'mifortTimesheet.login',
     'mifortTimesheet.company',
@@ -101,7 +89,22 @@ angular.module('mifortTimesheet', [
 ])
 ```
 4. Add new tab for your module to scope.tabs array in [bootstrapTabs.js](https://github.com/mifort-org/mifort-timesheet/blob/master/frontend/components/tabs/bootstrapTabs.js) directive
-
+```javascript
+scope.tabs = [
+                    {
+                        title: scope.companyName,
+                        url: 'company',
+                        active: false,
+                        available: userRole == 'owner'
+                    },
+                    {
+                        title: 'Projects',
+                        url: 'projects',
+                        active: false,
+                        available: userRole == 'owner' || userRole == 'manager'
+                    },
+                    ...
+```
 
 
 The similar approach can be used for any part of application. Just change it, comment it, create issues. This is Open Source!
