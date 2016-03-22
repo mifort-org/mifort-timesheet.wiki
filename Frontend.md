@@ -26,13 +26,12 @@ used as package manager for them and [Grunt](https://github.com/mifort-org/mifor
 * _underscore.js_ - provides a whole mess of useful functional programming helpers without extending any built-in objects
 * _moment.js_ - full featured date library for parsing, validating, manipulating, and formatting dates
 * _angular-moment.js_ - AngularJS directive and filters for moment.js
-* _angular-cookies.js_ - provides a convenient wrapper for reading and writing browser cookies
 * _ui-grid.min.js_ - Angular grid
 * _clickoutside.directive.js_ - Angular directive to detect a click outside of an elements scope
 * _daterangepicker.js_ - date range picker component for Bootstrap
 * _ng-bs-daterangepicker.js_ - Angular directive for bootstrap-daterangepicker
 * _angular-ui-notification.js_ - service providing simple notifications using Bootstrap 3 styles with css transitions for animating
-* _select.js_
+* _select.js_ - customizable select box
 * _angular-sanitize.js_ - provides functionality to render HTML
 * _intro.js_ - step-by-step guide and feature introduction
 * _angular-intro.js_ - an angularjs directive that wraps intro.js functionality
@@ -41,7 +40,7 @@ used as package manager for them and [Grunt](https://github.com/mifort-org/mifor
 * _bootstrapTabs_ - for left-side vertical tabs
 * _tableCell_ - for Calendar page month day cell
 * _projectRow_ - for each project on Projects page
-* _preferences_ - to with data in Localstorage
+* _preferences_ - to work with data in Localstorage
 * _customDay_ - for each Custom day hexagon on Calendar page
 * _propsFilter_ - angular filter for ng-repeat to filter values in Array
 * _dropdownFilter_ - for filter popup on Reports page
@@ -49,7 +48,7 @@ used as package manager for them and [Grunt](https://github.com/mifort-org/mifor
 * _timesheetIntro_ - for Intro Wizard on each page
 * _cuttedComment_ - for shortening the long comments on Reports page
 
-**[Grunt](https://github.com/mifort-org/mifort-timesheet/blob/master/Gruntfile.js)** used for minification, concatenation and versification of frontend resources.
+**[Grunt](https://github.com/mifort-org/mifort-timesheet/blob/master/Gruntfile.js)** used for minification, concatenation and versioning of frontend resources.
 
 **Grunt plugins**
 * _grunt-contrib-watch_ - run predefined tasks whenever watched file patterns are added, changed or deleted
@@ -76,7 +75,7 @@ used as package manager for them and [Grunt](https://github.com/mifort-org/mifor
 ```javascript
 angular.module('mifortTimesheet', [
     'ngRoute',
-    'ngCookies',
+    'ui.bootstrap',
     ...
 
     'mifortTimesheet.login',
