@@ -87,6 +87,7 @@ angular.module('mifortTimesheet', [
     'mifortTimesheet.employees'
 ])
 ```
+
 4. Add new tab for your module to scope.tabs array in [bootstrapTabs.js](https://github.com/mifort-org/mifort-timesheet/blob/master/frontend/components/tabs/bootstrapTabs.js) directive
 ```javascript
 scope.tabs = [
