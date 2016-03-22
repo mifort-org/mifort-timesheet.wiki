@@ -37,7 +37,7 @@ used as package manager for them and [Grunt](https://github.com/mifort-org/mifor
 * _intro.js_ - step-by-step guide and feature introduction
 * _angular-intro.js_ - an angularjs directive that wraps intro.js functionality
 
-**Custom Directives**
+**[Custom Directives](https://github.com/mifort-org/mifort-timesheet/tree/master/frontend/components)**
 * _bootstrapTabs_ - for left-side vertical tabs
 * _tableCell_ - for Calendar page month day cell
 * _projectRow_ - for each project on Projects page
@@ -49,7 +49,7 @@ used as package manager for them and [Grunt](https://github.com/mifort-org/mifor
 * _timesheetIntro_ - for Intro Wizard on each page
 * _cuttedComment_ - for shortening the long comments on Reports page
 
-**Grunt** used for minification, concatenation and versification of frontend resources.
+**[Grunt](https://github.com/mifort-org/mifort-timesheet/blob/master/Gruntfile.js)** used for minification, concatenation and versification of frontend resources.
 
 **Grunt plugins**
 * _grunt-contrib-watch_ - run predefined tasks whenever watched file patterns are added, changed or deleted
