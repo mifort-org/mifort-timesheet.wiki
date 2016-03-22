@@ -77,12 +77,4 @@ used as package manager for them and Grunt as task runner. SCSS used as CSS prep
 
 
 
-If you want to change e-mail template, you can just change ejs template from [backend/libs/mail-templates](https://github.com/mifort-org/mifort-timesheet/blob/master/backend/libs/mail-templates/invite.ejs)
-If you want to change implementation of e-mail notification, you should change sendInvite(to, companyName) function from [app.js](https://github.com/mifort-org/mifort-timesheet/blob/master/frontend/app.js).
-
-```javascript
-exports.sendInvite = function(to, companyName) {
-    console.log("Doing something");
-}
-```
 The similar approach can be used for any part of application. Just change it, comment it, create issues. This is Open Source!
