@@ -1,9 +1,9 @@
 ### Overview
 
-Mifort Timesheet frontend is based on HTML5/CSS3(SASS)/Angular. It has five basic modules with business logic: Calendar, Employees, Projects, Report and Timesheet. Each of the modules has no decencies on others.
+Mifort Timesheet frontend is based on HTML5/CSS3(SASS)/Angular. It has five basic modules with business logic: Calendar, Employees, Projects, Report and Timesheet. Each of the modules has no dependencies on other.
 
 #### Browsers support
-* _Internet Explorer 9+_
+* _Internet Explorer 10+_
 * _Edge_
 * _Chrome_
 * _Firefox_
@@ -15,10 +15,10 @@ Mifort Timesheet frontend is based on HTML5/CSS3(SASS)/Angular. It has five basi
 * _Tablet_
 
 #### Techologies
-Frontend is based on Angular and Angular-based libraries. We support the last stable versions of these libraries. Bower
-used as package manager for them and Grunt as task runner. SCSS used as CSS preprocessor.
+Frontend is based on Angular and Angular-based libraries. We support the last stable versions of these libraries. [Bower](https://github.com/mifort-org/mifort-timesheet/tree/master/frontend/bower_components)
+used as package manager for them and [Grunt](https://github.com/mifort-org/mifort-timesheet/blob/master/Gruntfile.js) as task runner. SCSS used as CSS preprocessor.
 
-**Frontend Libraries(Bower components)**
+**Frontend Libraries([Bower components](https://github.com/mifort-org/mifort-timesheet/tree/master/frontend/bower_components))**
 * _jquery.js_ - JavaScript library to work with HTML document traversal and manipulation, event handling, animation, and Ajax
 * _angular.js_ - JavaScript MVW Framework
 * _angular-route.js_ - provides routing and deeplinking services and directives for angular apps
