@@ -65,3 +65,16 @@ used as package manager for them and Grunt as task runner. SCSS used as CSS prep
 * _grunt-notify_ - automatic desktop notifications for Grunt errors and warnings
 * _grunt-cache-breaker_ - cache-breaker, appends a timestamp or md5 hash to any urls
 * _grunt-angular-templates_ - concatenate & register your AngularJS templates in the $templateCache
+
+#### Customizability 
+
+**How to add a new module?**
+
+If you want to change e-mail template, you can just change ejs template from [backend/libs/mail-templates](https://github.com/mifort-org/mifort-timesheet/blob/master/backend/libs/mail-templates/invite.ejs)
+If you want to change implementation of e-mail notification, you should change sendInvite(to, companyName) function from [mail.js](https://github.com/mifort-org/mifort-timesheet/blob/master/backend/libs/mail.js).
+```javascript
+exports.sendInvite = function(to, companyName) {
+    console.log("Doing something");
+}
+```
+The similar approach can be used for any part of application. Just change it, comment it, create issues. This is Open Source!
