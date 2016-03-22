@@ -70,7 +70,7 @@ used as package manager for them and Grunt as task runner. SCSS used as CSS prep
 
 **How to add a new module(page)?**
 
-1. Create folder and add Controller, Service and Template into it if needed under the frontend directory
+1. Create folder and add Controller, Service and Template into it if needed under the [frontend](https://github.com/mifort-org/mifort-timesheet/tree/master/frontend) directory
 2. Create angular.module in your javascript file for new module, define template and routing settings for it
 3. Insert your module as an dependency into [app.js](https://github.com/mifort-org/mifort-timesheet/blob/master/frontend/app.js)
 4. Add new tab for your module to scope.tabs array in [bootstrapTabs.js](https://github.com/mifort-org/mifort-timesheet/blob/master/frontend/components/tabs/bootstrapTabs.js) directive
