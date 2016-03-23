@@ -144,7 +144,7 @@ Parameters | _userId_ - unique user id
 Content-Type | application/json
 *Response:*
 ```
-201 No content
+204 No content
 ```
 
 #### Add new User
