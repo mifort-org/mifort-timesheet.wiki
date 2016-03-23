@@ -138,5 +138,5 @@ Parameters | _projectId_ - unique project id
 Content-Type | application/json
 *Response:*
 ```
-201 No content
+204 No content
 ```
