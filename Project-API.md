@@ -128,3 +128,15 @@ Content-Type | application/json
     ]
 }
 ```
+
+#### Delete project
+Property | Value
+--- | ---
+Method | DELETE
+URL | /api/v1/project/_`<projectId>`_
+Parameters | _projectId_ - unique project id
+Content-Type | application/json
+*Response:*
+```
+201 No content
+```
