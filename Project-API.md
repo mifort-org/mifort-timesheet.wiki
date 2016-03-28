@@ -129,6 +129,42 @@ Content-Type | application/json
 }
 ```
 
+#### Activate/Restore project
+Property | Value
+--- | ---
+Method | GET
+URL | /api/v1/project/activate/<projectId>
+Parameters | _projectId_ - unique project id
+Content-Type | application/json
+*Response:* 
+```json 
+{
+    "_id":"13",
+    "name":"Super Project",
+    "description": "Bla bla bla",
+    "createdOn": "01/01/2015",
+    "updatedOn": "01/02/2015",
+    "active": true,
+    "template": {
+        "date": "",
+        "role": "",
+        "time": "4",
+        "comment": ""
+    },
+    "defaultValues": [
+        {
+            "date": "01/01/2015",
+            "comment": "AAAAA"
+        }
+    ],
+    "periods" : [
+        {
+            "start": "01/01/2015",
+            "end": "02/01/2015"
+        }
+    ]
+}
+```
 #### Delete project
 Property | Value
 --- | ---
