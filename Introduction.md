@@ -11,7 +11,7 @@ Mifort Timesheet – the full independent web application, which automate a time
 * E-mail notification 
 * Authorization by Google
 
-[[images/report3.png]]
+[[images/report4.png]]
 
 ### Technologies & Frameworks
 Timesheet application is based on the following technologies:
