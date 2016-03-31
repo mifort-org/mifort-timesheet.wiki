@@ -1,6 +1,6 @@
 Mifort Timesheet – the full independent web application, which automate a time tracking process for any company. It's an easy way to fill/manage employee time. 
 
-[[images/timesheet.png]]
+[[images/timesheet3.png]]
 
 ### Fetures & Benefits
 * Easy timetracking process
@@ -11,7 +11,7 @@ Mifort Timesheet – the full independent web application, which automate a time
 * E-mail notification 
 * Authorization by Google
 
-[[images/report.png]]
+[[images/report3.png]]
 
 ### Technologies & Frameworks
 Timesheet application is based on the following technologies:
