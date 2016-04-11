@@ -13,12 +13,20 @@ Content-Type | application/json
     "value":["aaaa","bbbb"]
   },
   {
-    "field":"projectName",
-    "value":["Super project","Super project3333"]
+   "field": "project",
+   "value": [
+       {
+           "name": "Bla",
+           "active": true
+       },
+       {
+           "name": "Fdsfdfsdf",
+           "active": true
+       }]
   },
   {
    "field":"role",
-  "value":["Developer","Developer2","QA"]
+   "value":["Developer","Developer2","QA"]
   }
 ]
 ```
