@@ -25,6 +25,31 @@ Content-Type | application/json
     ]
 }
 ```
+#### Get users by id
+Property | Value
+--- | ---
+Method | GET
+URL | /api/v1/user/_`<userId>`_
+Parameters | _userId_ - unique user Id
+Content-Type | application/json
+*Response:*
+```json 
+[ {
+    "_id": "12312312312",
+    "companyId": "c1",
+    "displayName": "Andrew A",
+    "workload": 8,
+    "assignments" : [ 
+        {
+            "userId": "12312312312",
+            "role": "Developer",
+            "workload": 4,
+            "projectId": "p1",
+            "projectName": "Super puper project"
+        },
+   ]
+}]
+```
 
 #### Get users by projectId
 Property | Value
