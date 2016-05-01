@@ -163,7 +163,7 @@ Content-Type | application/json
            {
                "field": "role",
                "value": ["Developer", "QA"]
-           },
+           }
        ],
     "page":2,
     "groupBy": ["userName", "projectName"],
