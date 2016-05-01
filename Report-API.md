@@ -18,7 +18,7 @@ Content-Type | application/json
     ]
   },
   {
-   "field": "project",
+   "field": "projects",
    "value": [
        {
            "name": "Bla",
