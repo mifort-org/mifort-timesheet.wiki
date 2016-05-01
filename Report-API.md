@@ -9,8 +9,13 @@ Content-Type | application/json
 ```json
 [
   {
-    "field":"userName",
-    "value":["aaaa","bbbb"]
+    "field":"users",
+    "value":[
+        {
+            "_id": "23423432",
+            "displayName": "Andrew Voitov"
+        }
+    ]
   },
   {
    "field": "project",
@@ -52,8 +57,8 @@ Content-Type | application/json
                "end": "02/02/2014"
            },
            {
-               "field": "userName",
-               "value": ["Bob Marley", "Andrew Voitov"]
+               "field": "userId",
+               "value": ["1322312321", "3545t345t345"]
            },
            {
                "field": "projectName",
@@ -111,8 +116,8 @@ Content-Type | application/json
                "end": "02/02/2014"
            },
            {
-               "field": "userName",
-               "value": ["Bob Marley", "Andrew Voitov"]
+               "field": "userId",
+               "value": ["24234234234", "5464564565"]
            },
            {
                "field": "projectName",
@@ -153,8 +158,8 @@ Content-Type | application/json
                "end": "02/02/2014"
            },
            {
-               "field": "userName",
-               "value": ["Bob Marley", "Andrew Voitov"]
+               "field": "userId",
+               "value": ["24234234234", "5464564565"]
            },
            {
                "field": "projectName",
@@ -166,7 +171,7 @@ Content-Type | application/json
            }
        ],
     "page":2,
-    "groupBy": ["userName", "projectName"],
+    "groupBy": ["userId", "projectName"],
     "pageSize": 20
 }
 ```
@@ -180,11 +185,13 @@ if(page == 1) {
 ```json
 [
   {"time":3,
+   "userId": "234324324",
    "userName":"A",
    "projectName":"12312312312"},
 
   {"time":3,
    "userName":"B",
+   "userId": "564565654",
    "projectName":"12312312312"}
 ]
 ```
@@ -206,7 +213,7 @@ Content-Type | application/json
             },
     "filters":[ ],
     "page":2,
-    "groupBy": ["userName", "projectName"],
+    "groupBy": ["userId", "projectName"],
     "isCommentNeeded": true,
     "pageSize": 20
 }
@@ -224,10 +231,12 @@ if(page == 1) {
   {"time":3,
    "userName":"A",
    "projectName":"12312312312",
+   "userId": "234324324",
    "comments":["A", "B", "C"] },
 
   {"time":3,
    "userName":"B",
+   "userId": "234324324",
    "projectName":"12312312312",
    "comments":["A", "B", "C"]}
 ]
@@ -255,8 +264,8 @@ Content-Type | application/json
                "end": "02/02/2014"
            },
            {
-               "field": "userName",
-               "value": ["Bob Marley", "Andrew Voitov"]
+               "field": "userId",
+               "value": ["2132334324", "6575678676"]
            },
            {
                "field": "projectName",
@@ -267,7 +276,7 @@ Content-Type | application/json
                "value": ["Developer", "QA"]
            },
        ],
-    "groupBy": ["userName", "projectName"]
+    "groupBy": ["userId", "projectName"]
 }
 ```
 *Response:*
